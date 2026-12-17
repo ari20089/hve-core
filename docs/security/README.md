@@ -36,6 +36,7 @@ Skills whose shipped scripts make network requests, handle credentials, parse co
 | **hve-setup**                                   | Local PowerShell + Bash file copy into a target repository; `jq`, `git`, VS Code CLI subprocesses                                                                 | [SECURITY.md](https://github.com/microsoft/hve-core/blob/main/plugins/base/skills/hve-setup/SECURITY.md)                         |
 | **session-log-canvas-update** (repository only) | Local Node.js CLI; installed or operator-named session event schema parsing; operator-selected `--indexer` module import; one fixed baseline write                | [SECURITY.md](https://github.com/microsoft/hve-core/blob/main/.github/skills/session-log-canvas-update/SECURITY.md)              |
 | **code-review**                                 | Local Node CLI; bounded Git/JSON evidence capture and contained revision-checked review persistence                                                               | [SECURITY.md](https://github.com/microsoft/hve-core/blob/main/plugins/base/skills/code-review/SECURITY.md)                       |
+| **rpi-tracking-audit**                          | Local Python CLI; untrusted tracking-file parsing; credential redaction                                                                                           | [SECURITY.md](https://github.com/microsoft/hve-core/blob/main/plugins/base/skills/rpi-tracking-audit/SECURITY.md)                |
 
 ## Security Posture
 

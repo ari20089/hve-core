@@ -91,6 +91,7 @@ Invoke `/rpi` in Copilot CLI (or `/hve-core:rpi` for All and `/hve-base:rpi` for
 | `/rpi phase=refine`      | Optional phase  | Subtractive simplification and redesign as part of Review (`RF-xxx`)                      |
 | `/rpi phase=walkthrough` | Standalone mode | Understand existing code, UI, or tracking artifacts step by step                          |
 | `/code-review`           | Separate skill  | Review any PR, branch comparison, commit, or local diff with optional Code Review canvas  |
+| `/rpi-tracking-audit`    | Separate skill  | Check where each task stands and whether its tracking artifacts still agree, read-only    |
 
 > [!TIP]
 > When your host shows canvases, `/rpi phase=full` opens the [RPI Workflow canvas](rpi-workflow-canvas) (`hve-core-rpi-workflow`) beside the chat so you can follow phases across single or coordinated sessions, answer decisions, adjust optional phases and per-phase preferences for the current session, or save those preferences to `AGENTS.md` or a repo-level RPI skill.

@@ -1,6 +1,6 @@
 # Base workflow, builder, setup, code review, and canvases
 
-Start with `/rpi` for a single phase (research, plan, challenge, critique, implement, review, refine, or walkthrough) or a full resumable RPI lifecycle, `/hve-builder` to author, review, or test an agent, instruction, or skill, `/hve-setup` to install or configure HVE Core, or `/code-review` to review a captured change. The plugin also ships the RPI Workflow, Session Log, and Code Review canvases.
+Start with `/rpi` for a single phase (research, plan, challenge, critique, implement, review, refine, or walkthrough) or a full resumable RPI lifecycle, `/hve-builder` to author, review, or test an agent, instruction, or skill, `/hve-setup` to install or configure HVE Core, `/code-review` to review a captured change, or `/rpi-tracking-audit` to check where RPI work stands without changing a tracking file. The plugin also ships the RPI Workflow, Session Log, and Code Review canvases.
 
 ## Install
 
